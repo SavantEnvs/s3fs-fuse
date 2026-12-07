@@ -1,0 +1,5 @@
+/dir/
+Content-Length: 0
+Content-Type: application/x-directory
+x-amz-meta-mode: 16877
+Last-Modified: Sun, 13 Sep 2020 12:26:40 GMT

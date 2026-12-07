@@ -1,0 +1,2 @@
+# Seeds are raw bytes (some hold CR): never normalize line endings.
+*/testsuite/** -text

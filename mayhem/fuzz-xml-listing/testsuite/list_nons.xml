@@ -1,0 +1,3 @@
+/
+<ListBucketResult><Name>b</Name><IsTruncated>false</IsTruncated><Contents><Key>x
+y</Key><Size>1</Size></Contents></ListBucketResult>

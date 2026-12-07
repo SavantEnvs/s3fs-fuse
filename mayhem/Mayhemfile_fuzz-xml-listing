@@ -1,0 +1,9 @@
+project: savantenvs/s3fs-fuse
+target: fuzz-xml-listing
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-xml-listing/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-xml-listing
+    libfuzzer: true
+    timeout: 10

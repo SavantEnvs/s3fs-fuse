@@ -1,0 +1,6 @@
+photo.JPG
+# mime types
+text/plain		txt text conf
+image/jpeg		jpeg jpg jpe
+application/x-gzip gz tgz
+

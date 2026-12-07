@@ -1,0 +1,9 @@
+project: savantenvs/s3fs-fuse
+target: fuzz-curl-util
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-curl-util/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-curl-util
+    libfuzzer: true
+    timeout: 10

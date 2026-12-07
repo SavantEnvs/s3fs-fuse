@@ -1,0 +1,7 @@
+https://bucket.s3-us-west-2.amazonaws.com/?prefix=a
+host: bucket.s3.amazonaws.com
+x-amz-date: 20200913T122640Z
+x-amz-content-sha256: UNSIGNED-PAYLOAD
+Content-Type: text/plain
+ETag: "abc"
+x-amz-meta-mode: 33188

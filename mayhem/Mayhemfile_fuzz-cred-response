@@ -1,0 +1,9 @@
+project: savantenvs/s3fs-fuse
+target: fuzz-cred-response
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-cred-response/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-cred-response
+    libfuzzer: true
+    timeout: 10

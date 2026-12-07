@@ -1,0 +1,15 @@
+base64 aGVsbG8gczNmcw==
+decode64 hello s3fs
+urlenc a%20b%2Fc%3Fd%3De%26f
+urldec x y/z
+crenc a%0Db%45c
+iso8601 1600000000
+xattrs 2 user.a=val user.b=
+ibm 1 tok123 1600003600
+stat 1 size=1234 mode=100644 uid=1001 gid=1002 mtime=1600000000
+list 0 truncated=1 next=dir/b.txt
+  obj a.txt dir=0 size=5 etag="e1"
+  obj b.txt dir=0 size=7 etag="e2"
+  obj sub/ dir=1 size=-1 etag=
+uploadid up-42
+cache found=1 type=0 after_remove=0

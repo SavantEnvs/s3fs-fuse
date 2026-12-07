@@ -1,0 +1,9 @@
+project: savantenvs/s3fs-fuse
+target: fuzz-metaheader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-metaheader/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-metaheader
+    libfuzzer: true
+    timeout: 10

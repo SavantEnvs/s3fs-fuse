@@ -1,0 +1,6 @@
+/link
+Content-Type: application/octet-stream
+x-amz-meta-mode: 0120777
+x-amz-meta-xattr: {"user.a":"dmFs"}
+x-amz-meta-goog-reserved-file-mtime: 1600000000
+x-amz-meta-symlink-lstat: 1

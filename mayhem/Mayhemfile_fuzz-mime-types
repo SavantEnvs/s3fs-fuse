@@ -1,0 +1,9 @@
+project: savantenvs/s3fs-fuse
+target: fuzz-mime-types
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-mime-types/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-mime-types
+    libfuzzer: true
+    timeout: 10

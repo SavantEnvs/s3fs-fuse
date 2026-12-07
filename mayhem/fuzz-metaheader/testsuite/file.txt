@@ -1,0 +1,11 @@
+/dir/file.txt
+Content-Length: 1234
+Content-Type: text/plain
+ETag: "9b2cf535f27731c974343645a3985328"
+Last-Modified: Sun, 13 Sep 2020 12:26:40 GMT
+x-amz-meta-mode: 33188
+x-amz-meta-uid: 1001
+x-amz-meta-gid: 1002
+x-amz-meta-mtime: 1600000000.123456789
+x-amz-meta-ctime: 1600000000
+x-amz-meta-atime: 1600000000
